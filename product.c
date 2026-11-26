@@ -1,12 +1,7 @@
 #include <stdio.h>
 
-int main(void) {
-	printf("Hello, world!\n");
-printf("welcome to stockwise\n");
-
-
-
-
-	return 0;
+int main()
+{
+	printf("Hello, world !\n");
+return 0;
 }
-
