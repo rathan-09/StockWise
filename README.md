@@ -48,17 +48,13 @@ StockWise is a learning project demonstrating core C programming concepts, inclu
 
 The program displays the following menu after loading the saved inventory:
 
-| Choice | Operation |
-|:---:|---|
-| `1` | Add Product |
-| `2` | Display Products |
-| `3` | Search Product |
-| `4` | Update Product |
-| `5` | Restock Product |
-| `6` | Sell Product |
-| `7` | Low Stock Report |
-| `8` | Expiry Report |
-| `0` | Save and Exit |
+| Choice | Operation | Choice | Operation |
+|:---:|---|:---:|---|
+| `1` | Add Product | `5` | Restock Product |
+| `2` | Display Products | `6` | Sell Product |
+| `3` | Search Product | `7` | Low Stock Report |
+| `4` | Update Product | `8` | Expiry Report |
+| `0` | Save and Exit | | |
 
 The number shown in the menu title represents the current number of products in the inventory.
 
@@ -148,83 +144,89 @@ The algorithm diagrams describe the intended program logic. The terminal screens
 
 The following images are extracted from the 10-page terminal walkthrough supplied with the project.
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
 <details>
 <summary><strong>01 — Main menu</strong></summary>
-
-![StockWise main menu](docs/screenshots/01-main-menu.png)
+<br />
+<img src="docs/screenshots/01-main-menu.png" alt="StockWise main menu" />
 </details>
 
 <details>
 <summary><strong>02 — Add product</strong></summary>
-
-![Adding Chilli Powder](docs/screenshots/02-add-product.png)
+<br />
+<img src="docs/screenshots/02-add-product.png" alt="Adding Chilli Powder" />
 </details>
 
 <details>
 <summary><strong>03 — Display inventory</strong></summary>
-
-![Seven-product inventory table](docs/screenshots/03-display-products.png)
+<br />
+<img src="docs/screenshots/03-display-products.png" alt="Seven-product inventory table" />
 </details>
 
 <details>
 <summary><strong>04 — Search product</strong></summary>
-
-![Search result for Organic Eggs](docs/screenshots/04-search-product.png)
+<br />
+<img src="docs/screenshots/04-search-product.png" alt="Search result for Organic Eggs" />
 </details>
 
 <details>
 <summary><strong>05 — Update product</strong></summary>
-
-![Updating Greek Yogurt price](docs/screenshots/05-update-product.png)
+<br />
+<img src="docs/screenshots/05-update-product.png" alt="Updating Greek Yogurt price" />
 </details>
+
+</td>
+<td width="50%" valign="top">
 
 <details>
 <summary><strong>06 — Restock product</strong></summary>
-
-![Restocking Sourdough Bread](docs/screenshots/06-restock-product.png)
+<br />
+<img src="docs/screenshots/06-restock-product.png" alt="Restocking Sourdough Bread" />
 </details>
 
 <details>
 <summary><strong>07 — Sell product</strong></summary>
-
-![Selling Steel Bottles](docs/screenshots/07-sell-product.png)
+<br />
+<img src="docs/screenshots/07-sell-product.png" alt="Selling Steel Bottles" />
 </details>
 
 <details>
 <summary><strong>08 — Low-stock report</strong></summary>
-
-![Low-stock report](docs/screenshots/08-low-stock-report.png)
+<br />
+<img src="docs/screenshots/08-low-stock-report.png" alt="Low-stock report" />
 </details>
 
 <details>
 <summary><strong>09 — Expiry report</strong></summary>
-
-![Expiry report](docs/screenshots/09-expiry-report.png)
+<br />
+<img src="docs/screenshots/09-expiry-report.png" alt="Expiry report" />
 </details>
 
 <details>
 <summary><strong>10 — Exit screen</strong></summary>
-
-![StockWise exit message](docs/screenshots/10-exit.png)
+<br />
+<img src="docs/screenshots/10-exit.png" alt="StockWise exit message" />
 </details>
+
+</td>
+</tr>
+</table>
 
 ## 🗂️ Algorithm Flowcharts
 
 The flowcharts below correspond to the program's main operations and storage routines. Select a diagram to open it.
 
-| Diagram | File |
-|---|---|
-| Main program | [01 — Main program](docs/algorithms/01-main-program.webp) |
-| Add product | [02 — Add product](docs/algorithms/02-add-product.webp) |
-| Display products | [03 — Display products](docs/algorithms/03-display-products.webp) |
-| Search product | [04 — Search product](docs/algorithms/04-search-product.webp) |
-| Update product | [05 — Update product](docs/algorithms/05-update-product.webp) |
-| Restock product | [06 — Restock product](docs/algorithms/06-restock-product.webp) |
-| Sell product | [07 — Sell product](docs/algorithms/07-sell-product.webp) |
-| Low-stock report | [08 — Low-stock report](docs/algorithms/08-low-stock-report.webp) |
-| Expiry report | [09 — Expiry report](docs/algorithms/09-expiry-report.webp) |
-| Save products | [10 — Save products](docs/algorithms/10-save-products.webp) |
-| Load products | [11 — Load products](docs/algorithms/11-load-products.webp) |
+| Diagram | File | Diagram | File |
+|---|---|---|---|
+| Main program | [01 — Main program](docs/algorithms/01-main-program.webp) | Sell product | [07 — Sell product](docs/algorithms/07-sell-product.webp) |
+| Add product | [02 — Add product](docs/algorithms/02-add-product.webp) | Low-stock report | [08 — Low-stock report](docs/algorithms/08-low-stock-report.webp) |
+| Display products | [03 — Display products](docs/algorithms/03-display-products.webp) | Expiry report | [09 — Expiry report](docs/algorithms/09-expiry-report.webp) |
+| Search product | [04 — Search product](docs/algorithms/04-search-product.webp) | Save products | [10 — Save products](docs/algorithms/10-save-products.webp) |
+| Update product | [05 — Update product](docs/algorithms/05-update-product.webp) | Load products | [11 — Load products](docs/algorithms/11-load-products.webp) |
+| Restock product | [06 — Restock product](docs/algorithms/06-restock-product.webp) | | |
 
 ## 🖥️ Installation
 
