@@ -48,13 +48,48 @@ StockWise is a learning project demonstrating core C programming concepts, inclu
 
 The program displays the following menu after loading the saved inventory:
 
-| Choice | Operation | Choice | Operation |
-|:---:|---|:---:|---|
-| `1` | Add Product | `5` | Restock Product |
-| `2` | Display Products | `6` | Sell Product |
-| `3` | Search Product | `7` | Low Stock Report |
-| `4` | Update Product | `8` | Expiry Report |
-| `0` | Save and Exit | | |
+<div align="center">
+<table>
+  <thead>
+    <tr>
+      <th align="center" width="80">Choice</th>
+      <th align="left" width="340">Operation</th>
+      <th align="center" width="80">Choice</th>
+      <th align="left" width="340">Operation</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center"><code>1</code></td>
+      <td>Add Product</td>
+      <td align="center"><code>5</code></td>
+      <td>Restock Product</td>
+    </tr>
+    <tr>
+      <td align="center"><code>2</code></td>
+      <td>Display Products</td>
+      <td align="center"><code>6</code></td>
+      <td>Sell Product</td>
+    </tr>
+    <tr>
+      <td align="center"><code>3</code></td>
+      <td>Search Product</td>
+      <td align="center"><code>7</code></td>
+      <td>Low Stock Report</td>
+    </tr>
+    <tr>
+      <td align="center"><code>4</code></td>
+      <td>Update Product</td>
+      <td align="center"><code>8</code></td>
+      <td>Expiry Report</td>
+    </tr>
+    <tr>
+      <td align="center"><code>0</code></td>
+      <td colspan="3">Save and Exit</td>
+    </tr>
+  </tbody>
+</table>
+</div>
 
 The number shown in the menu title represents the current number of products in the inventory.
 
@@ -144,9 +179,10 @@ The algorithm diagrams describe the intended program logic. The terminal screens
 
 The following images are extracted from the 10-page terminal walkthrough supplied with the project.
 
+<div align="center">
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="420" valign="top">
 
 <details>
 <summary><strong>01 — Main menu</strong></summary>
@@ -179,7 +215,7 @@ The following images are extracted from the 10-page terminal walkthrough supplie
 </details>
 
 </td>
-<td width="50%" valign="top">
+<td width="420" valign="top">
 
 <details>
 <summary><strong>06 — Restock product</strong></summary>
@@ -214,19 +250,61 @@ The following images are extracted from the 10-page terminal walkthrough supplie
 </td>
 </tr>
 </table>
+</div>
 
 ## 🗂️ Algorithm Flowcharts
 
 The flowcharts below correspond to the program's main operations and storage routines. Select a diagram to open it.
 
-| Diagram | File | Diagram | File |
-|---|---|---|---|
-| Main program | [01 — Main program](docs/algorithms/01-main-program.webp) | Sell product | [07 — Sell product](docs/algorithms/07-sell-product.webp) |
-| Add product | [02 — Add product](docs/algorithms/02-add-product.webp) | Low-stock report | [08 — Low-stock report](docs/algorithms/08-low-stock-report.webp) |
-| Display products | [03 — Display products](docs/algorithms/03-display-products.webp) | Expiry report | [09 — Expiry report](docs/algorithms/09-expiry-report.webp) |
-| Search product | [04 — Search product](docs/algorithms/04-search-product.webp) | Save products | [10 — Save products](docs/algorithms/10-save-products.webp) |
-| Update product | [05 — Update product](docs/algorithms/05-update-product.webp) | Load products | [11 — Load products](docs/algorithms/11-load-products.webp) |
-| Restock product | [06 — Restock product](docs/algorithms/06-restock-product.webp) | | |
+<div align="center">
+<table>
+  <thead>
+    <tr>
+      <th align="left" width="180">Diagram</th>
+      <th align="left" width="240">File</th>
+      <th align="left" width="180">Diagram</th>
+      <th align="left" width="240">File</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Main program</td>
+      <td><a href="docs/algorithms/01-main-program.webp">01 — Main program</a></td>
+      <td>Sell product</td>
+      <td><a href="docs/algorithms/07-sell-product.webp">07 — Sell product</a></td>
+    </tr>
+    <tr>
+      <td>Add product</td>
+      <td><a href="docs/algorithms/02-add-product.webp">02 — Add product</a></td>
+      <td>Low-stock report</td>
+      <td><a href="docs/algorithms/08-low-stock-report.webp">08 — Low-stock report</a></td>
+    </tr>
+    <tr>
+      <td>Display products</td>
+      <td><a href="docs/algorithms/03-display-products.webp">03 — Display products</a></td>
+      <td>Expiry report</td>
+      <td><a href="docs/algorithms/09-expiry-report.webp">09 — Expiry report</a></td>
+    </tr>
+    <tr>
+      <td>Search product</td>
+      <td><a href="docs/algorithms/04-search-product.webp">04 — Search product</a></td>
+      <td>Save products</td>
+      <td><a href="docs/algorithms/10-save-products.webp">10 — Save products</a></td>
+    </tr>
+    <tr>
+      <td>Update product</td>
+      <td><a href="docs/algorithms/05-update-product.webp">05 — Update product</a></td>
+      <td>Load products</td>
+      <td><a href="docs/algorithms/11-load-products.webp">11 — Load products</a></td>
+    </tr>
+    <tr>
+      <td>Restock product</td>
+      <td><a href="docs/algorithms/06-restock-product.webp">06 — Restock product</a></td>
+      <td colspan="2"></td>
+    </tr>
+  </tbody>
+</table>
+</div>
 
 ## 🖥️ Installation
 
